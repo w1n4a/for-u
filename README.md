@@ -12,4 +12,4 @@ yay -S for-u
 ```
 
 ## License
-Project uses **GPLv2** license
+Project uses **GPLv3** license
