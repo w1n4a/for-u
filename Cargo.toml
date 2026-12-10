@@ -1,0 +1,11 @@
+[package]
+name = "for-u"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+befli = "4.0.0-keys"
+colors-rs = "1.0.0"
+equ = "1.1.1"
+reqwest = "0.13.5"
+tokio = { version = "1.54.1", features = ["full"] }
