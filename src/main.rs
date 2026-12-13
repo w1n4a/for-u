@@ -26,7 +26,7 @@ async fn main() {
 }
 
 async fn get(name: &str) {
-    let file = equ::new("/usr/share/for-u/url.dat").load().unwrap();
+    let file = equ::new("/config/url.dat").load().unwrap();
     let client = reqwest::Client::builder()
         .user_agent("Mozilla/5.0 (X11; Linux x86_64; rv:133.0) Gecko/20100101 Firefox/133.0")
         .build()
